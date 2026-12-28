@@ -1,5 +1,7 @@
 # Figma Audit
 
+> **Deprecated (2026-12-29).** This pipeline is no longer in use and the repository is archived. All workflows are disabled. Use the [Handover plugin](https://github.com/ishanjalan/handover) on demand instead. See [decision 0001](docs/decisions/0001-deprecate-figma-audit.md).
+
 Org-wide design quality pipeline for Figma Enterprise. Catches handover issues before developers hit them — auto-generated layer names, dead structure (hidden layers, empty containers, detached instances), and non-responsive frames.
 
 Two modes:
